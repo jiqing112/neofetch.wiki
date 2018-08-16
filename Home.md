@@ -1,7 +1,7 @@
 Welcome to the neofetch wiki.
 - **[Home](https://github.com/dylanaraps/neofetch/wiki)**
 - **General**
-    - [Dependencies](https://github.com/dylanaraps/neofetch/wiki/Dependencies)
+    - [Dependencies](https://github.com/jiqing112/neofetch/wiki/Dependencies)
     - [Installation](https://github.com/dylanaraps/neofetch/wiki/Installation)
     - [Getting Started](https://github.com/dylanaraps/neofetch/wiki/Getting-Started)
     - [Frequently Asked Questions](https://github.com/dylanaraps/neofetch/wiki/Frequently-Asked-Questions)
