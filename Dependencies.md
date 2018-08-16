@@ -1,6 +1,6 @@
-This page lists the programs/dependencies Neofetch needs to run.
+这个页面列举了关于Neofetch需要注意的一些问题/依赖 。
 
-**NOTE:** Neofetch only requires **BASH**, the rest of the dependencies are entirely optional and only enable additional features and functionality.
+**NOTE:** Neofetch 只需要 **BASH**, 其余的依赖项完全是可选的，只能额外启用其他功能。.
 
 ## Table of Contents
 
